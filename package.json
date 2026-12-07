@@ -1,0 +1,20 @@
+{
+  "name": "playwrite_automationqa_final_project",
+  "version": "1.0.0",
+  "description": "At the end of the course you build a **complete Playwright + TypeScript test setup** for a\r real-looking web application: an online bookstore called **BookNest**. The app has a\r frontend and a REST API. It runs locally and needs no internet, database or extra packages.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:final": "node app/server.mjs",
+    "test:final": "playwright test --config=playwright.config.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
